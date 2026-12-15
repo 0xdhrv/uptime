@@ -4,24 +4,25 @@
     "url": "https://dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/dhrv.pw.ico",
     "slug": "dhruv-portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.70%",
     "time": 239,
     "timeDay": 186,
     "timeWeek": 198,
     "timeMonth": 178,
-    "timeYear": 242,
+    "timeYear": 243,
     "dailyMinutesDown": {
       "2026-02-23": 22,
       "2026-04-27": 231,
       "2026-06-08": 75,
       "2026-08-15": 17,
       "2026-09-07": 317,
-      "2026-09-06": 905
+      "2026-09-06": 905,
+      "2026-12-15": 2
     }
   },
   {
@@ -29,12 +30,12 @@
     "url": "https://cv.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/cv.dhrv.pw.ico",
     "slug": "dhruv-resume",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.41%",
+    "uptimeYear": "99.42%",
     "time": 367,
     "timeDay": 145,
     "timeWeek": 150,
@@ -46,7 +47,8 @@
       "2026-09-08": 549,
       "2026-09-07": 1122,
       "2026-10-08": 1167,
-      "2026-10-07": 191
+      "2026-10-07": 191,
+      "2026-12-15": 2
     }
   },
   {
@@ -72,10 +74,10 @@
     "url": "https://oneko.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/oneko.dhrv.pw.ico",
     "slug": "oneko",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 879,
@@ -83,17 +85,19 @@
     "timeWeek": 756,
     "timeMonth": 845,
     "timeYear": 879,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Microkeys",
     "url": "https://microkeys.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/microkeys.dhrv.pw.ico",
     "slug": "microkeys",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 137,
@@ -101,17 +105,19 @@
     "timeWeek": 131,
     "timeMonth": 138,
     "timeYear": 137,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Lilpix",
     "url": "https://lilpix.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/lilpix.dhrv.pw.ico",
     "slug": "lilpix",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 125,
@@ -119,16 +125,18 @@
     "timeWeek": 136,
     "timeMonth": 123,
     "timeYear": 125,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Goto",
     "url": "https://goto.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/goto.dhrv.pw.ico",
     "slug": "goto",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -137,6 +145,8 @@
     "timeWeek": 153,
     "timeMonth": 135,
     "timeYear": 127,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 0
+    }
   }
 ]
