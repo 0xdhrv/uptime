@@ -4,16 +4,16 @@
     "url": "https://dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/dhrv.pw.ico",
     "slug": "dhruv-portfolio",
-    "status": "down",
+    "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.70%",
-    "time": 239,
-    "timeDay": 165,
-    "timeWeek": 190,
-    "timeMonth": 184,
+    "time": 238,
+    "timeDay": 147,
+    "timeWeek": 183,
+    "timeMonth": 183,
     "timeYear": 245,
     "dailyMinutesDown": {
       "2026-02-23": 22,
@@ -22,7 +22,7 @@
       "2026-08-15": 17,
       "2026-09-07": 317,
       "2026-09-06": 905,
-      "2026-12-25": 2
+      "2026-12-25": 5
     }
   },
   {
@@ -30,24 +30,24 @@
     "url": "https://cv.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/cv.dhrv.pw.ico",
     "slug": "dhruv-resume",
-    "status": "down",
+    "status": "up",
     "uptime": "99.53%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.42%",
     "time": 363,
-    "timeDay": 90,
-    "timeWeek": 97,
-    "timeMonth": 131,
-    "timeYear": 347,
+    "timeDay": 83,
+    "timeWeek": 94,
+    "timeMonth": 129,
+    "timeYear": 346,
     "dailyMinutesDown": {
       "2026-02-23": 22,
       "2026-09-08": 549,
       "2026-09-07": 1122,
       "2026-10-08": 1167,
       "2026-10-07": 191,
-      "2026-12-25": 2
+      "2026-12-25": 5
     }
   },
   {
@@ -73,19 +73,19 @@
     "url": "https://oneko.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/oneko.dhrv.pw.ico",
     "slug": "oneko",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 843,
-    "timeDay": 520,
-    "timeWeek": 708,
-    "timeMonth": 784,
-    "timeYear": 843,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 839,
+    "timeDay": 565,
+    "timeWeek": 695,
+    "timeMonth": 779,
+    "timeYear": 839,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-25": 4
     }
   },
   {
@@ -93,19 +93,19 @@
     "url": "https://microkeys.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/microkeys.dhrv.pw.ico",
     "slug": "microkeys",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 132,
-    "timeDay": 92,
-    "timeWeek": 111,
-    "timeMonth": 123,
-    "timeYear": 132,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 131,
+    "timeDay": 81,
+    "timeWeek": 106,
+    "timeMonth": 121,
+    "timeYear": 131,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-25": 4
     }
   },
   {
@@ -113,19 +113,19 @@
     "url": "https://lilpix.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/lilpix.dhrv.pw.ico",
     "slug": "lilpix",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 119,
-    "timeDay": 66,
-    "timeWeek": 87,
-    "timeMonth": 109,
-    "timeYear": 119,
+    "time": 118,
+    "timeDay": 65,
+    "timeWeek": 85,
+    "timeMonth": 108,
+    "timeYear": 118,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-25": 4
     }
   },
   {
@@ -133,19 +133,19 @@
     "url": "https://goto.dhrv.pw",
     "icon": "https://icons.duckduckgo.com/ip3/goto.dhrv.pw.ico",
     "slug": "goto",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 124,
-    "timeDay": 109,
-    "timeWeek": 101,
-    "timeMonth": 129,
-    "timeYear": 124,
+    "time": 123,
+    "timeDay": 93,
+    "timeWeek": 98,
+    "timeMonth": 127,
+    "timeYear": 123,
     "dailyMinutesDown": {
-      "2026-12-25": 0
+      "2026-12-25": 3
     }
   }
 ]
